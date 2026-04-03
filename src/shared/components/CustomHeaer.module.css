@@ -1,0 +1,13 @@
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    font-style: normal;
+    text-align: center;
+}
+
+.contentCenter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

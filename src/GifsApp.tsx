@@ -4,6 +4,7 @@ import { PreviousSearches } from "./gifs/PreviousSearches"
 import { CustomHeader } from "./shared/components/CustomHeader"
 import { CustomSearchBar } from "./shared/components/CustomSearchBar"
 
+
 export function GifsApp() {
     const { gifs, handleSearch, previousTerms, handleTermClicked } = useGifs()
 

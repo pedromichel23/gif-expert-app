@@ -1,3 +1,4 @@
+import styles from './CustomSearchBar.module.css'
 import { useEffect, useState } from "react";
 
 interface Props {
@@ -26,7 +27,7 @@ export function CustomSearchBar({ placeholder = "Buscar", btnText, onQuery }: Pr
 
 
     return (
-        <div className="search-container">
+        <div className={styles.searchContainer}>
             <input type="text"
                 placeholder={placeholder}
                 value={query}

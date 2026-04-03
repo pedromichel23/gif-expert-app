@@ -1,3 +1,4 @@
+import styles from './GifList.module.css'
 import type { Gif } from "./interfaces/gif.interface";
 
 interface Props {
@@ -14,9 +15,9 @@ interface Props {
 
 export function GifList({ gifs }: Props) {
     return (
-        <div className="gifs-container">
+        <div className={styles.gifsContainer}>
             {gifs.map(gif => (
-                <div key={gif.id} className="gif-card">
+                <div key={gif.id} className={styles.gifCard}>
                     <img src={gif.url} alt={gif.title} />
                     <h3>{gif.title}</h3>
                     <p>
